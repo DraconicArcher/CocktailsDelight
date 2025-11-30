@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {"id": "hearthandharvest:green_grapes",
+      "required": false},
+    {"id": "pamhc2crops:greengrapeitem",
+      "required": false},
+    {
+      "id": "cocktailsdelight:white_grapes",
+      "required": false
+    }
+  ]
+}

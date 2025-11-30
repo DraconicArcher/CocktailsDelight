@@ -1,0 +1,37 @@
+
+{
+   "neoforge:conditions":[
+      {
+         "type":"neoforge:not",
+         "value":{
+            "type":"neoforge:tag_empty",
+            "tag":"c:foods/coffee"
+         }
+      }
+   ],
+   "type":"minecraft:crafting_shapeless",
+   "ingredients":[
+      {
+         "tag":"c:foods/coffee"
+      },
+      {
+         "item":"brewinandchewin:vodka"
+      },
+      {
+         "tag":"c:foods/milk"
+      },
+      {
+         "item":"brewinandchewin:tankard"
+      },
+      {
+         "item":"brewinandchewin:tankard"
+      },
+      {
+         "item":"brewinandchewin:tankard"
+      }
+   ],
+   "result":{
+      "id":"cocktailsdelight:white_russian",
+      "count":3
+   }
+}

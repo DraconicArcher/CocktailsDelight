@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "bottom": "cocktailsdelight:block/crate_bottom",
+    "side": "cocktailsdelight:block/red_grapes_crate_side",
+    "top": "cocktailsdelight:block/red_grapes_crate_top"
+  }
+}

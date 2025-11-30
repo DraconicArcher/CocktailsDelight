@@ -1,0 +1,45 @@
+
+
+{
+   "neoforge:conditions":[
+      {
+         "type":"neoforge:not",
+         "value":{
+            "type":"neoforge:tag_empty",
+            "tag":"c:foods/orange"
+         }
+      },
+      {
+         "type":"neoforge:not",
+         "value":{
+            "type":"neoforge:tag_empty",
+            "tag":"c:foods/chili_pepper"
+         }
+      }
+   ],
+   "type":"minecraft:crafting_shapeless",
+   "ingredients":[
+      {
+         "tag":"c:foods/orange"
+      },
+      {
+         "tag":"c:foods/chili_pepper"
+      },
+      {
+         "item":"brewinandchewin:beer"
+      },
+      {
+         "item":"cocktailsdelight:tequila"
+      },
+      {
+         "item":"minecraft:glass_bottle"
+      },
+      {
+         "item":"minecraft:glass_bottle"
+      }
+   ],
+   "result":{
+      "id":"cocktailsdelight:johnny_silverhand",
+      "count":2
+   }
+}

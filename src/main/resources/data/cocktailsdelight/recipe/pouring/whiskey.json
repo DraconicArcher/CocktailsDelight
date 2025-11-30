@@ -1,0 +1,12 @@
+{
+  "type": "brewinandchewin:keg_pouring",
+  "fluid": {
+    "amount": 250,
+    "id": "cocktailsdelight:whiskey"
+  },
+  "output": {
+    "count": 1,
+    "id": "cocktailsdelight:whiskey"
+  },
+  "unit": "millibuckets"
+}

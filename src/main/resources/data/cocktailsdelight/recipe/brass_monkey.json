@@ -1,0 +1,45 @@
+
+
+{
+   "neoforge:conditions":[
+      {
+         "type":"neoforge:not",
+         "value":{
+            "type":"neoforge:tag_empty",
+            "tag":"c:juices/orange_juice"
+         }
+      },
+      {
+         "type":"neoforge:not",
+         "value":{
+            "type":"neoforge:tag_empty",
+            "tag":"c:tentacles"
+         }
+      }
+   ],
+   "type":"minecraft:crafting_shapeless",
+   "ingredients":[
+      {
+         "tag":"c:juices/orange_juice"
+      },
+      {
+         "item":"cocktailsdelight:kraken_rum"
+      },
+      {
+         "item":"brewinandchewin:vodka"
+      },
+      {
+         "item":"minecraft:glass_bottle"
+      },
+      {
+         "item":"minecraft:glass_bottle"
+      },
+      {
+         "item":"minecraft:glass_bottle"
+      }
+   ],
+   "result":{
+      "id":"cocktailsdelight:brass_monkey",
+      "count":3
+   }
+}

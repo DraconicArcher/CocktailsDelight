@@ -1,0 +1,39 @@
+
+
+{
+   "neoforge:conditions":[
+      {
+         "type":"neoforge:not",
+         "value":{
+            "type":"neoforge:tag_empty",
+            "tag":"c:juices/lemon_juice"
+         }
+      },
+      {
+         "type":"neoforge:not",
+         "value":{
+            "type":"neoforge:tag_empty",
+            "tag":"c:foods/tea"
+         }
+      }
+   ],
+   "type":"minecraft:crafting_shapeless",
+   "ingredients":[
+      {
+         "tag":"c:juices/lemon_juice"
+      },
+      {
+         "tag":"c:foods/tea"
+      },
+      {
+         "item":"minecraft:glass_bottle"
+      },
+      {
+         "item":"minecraft:glass_bottle"
+      }
+   ],
+   "result":{
+      "id":"cocktailsdelight:half_and_half",
+      "count":2
+   }
+}

@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {"id": "vegandelight:soybean",
+      "required": false},
+    {"id": "peruviansdelight:soybean",
+      "required": false}
+  ]
+}

@@ -1,0 +1,29 @@
+{
+	"neoforge:conditions":[
+    {
+      "type":"neoforge:not",
+      "value":{
+        "type":"neoforge:tag_empty",
+        "tag":"c:foods/pomegranateitems"
+      }
+    }
+  ],
+  "type": "farmersdelight:cooking",
+  "experience": 1.0,
+  "ingredients": [
+    {
+      "tag": "c:foods/pomegranateitems"
+    },
+    {
+      "tag": "c:foods/berry"
+    },
+    {
+      "item": "minecraft:sugar"
+    }
+  ],
+  "recipe_book_tab": "misc",
+  "result": {
+    "count": 1,
+    "id": "cocktailsdelight:grenadine"
+  }
+}

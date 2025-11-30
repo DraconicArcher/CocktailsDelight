@@ -1,0 +1,13 @@
+{
+            "type":"minecraft:crafting_shapeless",
+            "ingredients":[
+
+               {
+                  "item":"cocktailsdelight:juniper_berries_crate"
+               }
+            ],
+            "result":{
+               "id":"cocktailsdelight:juniper_berries",
+               "count":9
+            }
+         }

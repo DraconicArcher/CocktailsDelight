@@ -1,0 +1,42 @@
+
+
+{
+   "neoforge:conditions":[
+      {
+         "type":"neoforge:not",
+         "value":{
+            "type":"neoforge:tag_empty",
+            "tag":"c:foods/orange"
+         }
+      }
+   ],
+   "type": "brewinandchewin:fermenting",
+   "base_fluid": {
+      "amount": 1000,
+      "ingredient": {
+         "id": "minecraft:water"
+      },
+      "unit": "millibuckets"
+   },
+   "fermentingtime": 6400,
+   "experience": 1.0,
+   "ingredients": [
+      {
+         "tag":"c:foods/orange"
+      },
+      {
+         "tag":"c:foods/orange"
+      },
+      {
+         "item": "minecraft:lapis_lazuli"
+      }
+
+   ],
+   "result": {
+      "amount": 1000,
+      "id": "cocktailsdelight:blue_curacao"
+   },
+   "temperature": 3,
+   "unit": "millibuckets"
+
+}

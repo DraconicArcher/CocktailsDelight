@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "h": {
+      "item": "cocktailsdelight:juniper_berries"
+    }
+  },
+  "pattern": [
+    "hhh",
+    "hhh",
+    "hhh"
+  ],
+  "result": {
+    "id": "cocktailsdelight:juniper_berries_crate"
+  },
+  "show_notification": true
+}

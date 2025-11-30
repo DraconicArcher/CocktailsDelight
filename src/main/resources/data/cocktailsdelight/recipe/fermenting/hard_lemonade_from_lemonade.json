@@ -1,0 +1,42 @@
+
+
+{
+   "neoforge:conditions":[
+      {
+         "type":"neoforge:not",
+         "value":{
+            "type":"neoforge:tag_empty",
+            "tag":"c:foods/lemon"
+         }
+      }
+   ],
+   "type": "brewinandchewin:fermenting",
+   "base_fluid": {
+      "amount": 1000,
+      "ingredient": {
+         "id": "cocktailsdelight:lemonade"
+      },
+      "unit": "millibuckets"
+   },
+   "fermentingtime": 4800,
+   "experience": 1.0,
+   "ingredients": [
+      {
+         "tag":"c:foods/lemon"
+      },
+      {
+         "tag":"c:foods/fruit"
+      },
+      {
+         "item": "minecraft:sugar"
+      },
+      []
+   ],
+   "result": {
+      "amount": 1000,
+      "id": "cocktailsdelight:hard_lemonade"
+   },
+   "temperature": 3,
+   "unit": "millibuckets"
+
+}

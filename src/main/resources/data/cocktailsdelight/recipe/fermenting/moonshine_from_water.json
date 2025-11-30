@@ -1,0 +1,45 @@
+
+
+{
+   "neoforge:conditions":[
+      {
+         "type":"neoforge:not",
+         "value":{
+            "type":"neoforge:tag_empty",
+            "tag":"c:crops/corn"
+         }
+      }
+   ],
+   "type": "brewinandchewin:fermenting",
+   "base_fluid": {
+      "amount": 1000,
+      "ingredient": {
+         "id": "minecraft:water"
+      },
+      "unit": "millibuckets"
+   },
+   "fermentingtime": 9600,
+   "experience": 1.0,
+   "ingredients": [
+      {
+         "tag":"c:crops/corn"
+      },
+      {
+         "tag":"c:crops/corn"
+      },
+      {
+         "tag":"c:crops/corn"
+      },
+      {
+         "item": "minecraft:sugar"
+      }
+
+   ],
+   "result": {
+      "amount": 1000,
+      "id": "cocktailsdelight:moonshine"
+   },
+   "temperature": 3,
+   "unit": "millibuckets"
+
+}

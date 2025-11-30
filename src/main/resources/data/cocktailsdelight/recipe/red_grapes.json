@@ -1,0 +1,13 @@
+{
+            "type":"minecraft:crafting_shapeless",
+            "ingredients":[
+
+               {
+                  "item":"cocktailsdelight:red_grapes_crate"
+               }
+            ],
+            "result":{
+               "id":"cocktailsdelight:red_grapes",
+               "count":9
+            }
+         }

@@ -1,0 +1,42 @@
+
+
+{
+  "neoforge:conditions":[
+    {
+      "type":"neoforge:not",
+      "value":{
+        "type":"neoforge:tag_empty",
+        "tag":"c:foods/mint"
+      }
+    },
+    {
+      "type":"neoforge:not",
+      "value":{
+        "type":"neoforge:tag_empty",
+        "tag":"c:juices/lime_juice"
+      }
+    }
+  ],
+  "type":"minecraft:crafting_shapeless",
+  "ingredients":[
+    {
+      "tag":"c:juices/lime_juice"
+    },
+    {
+      "tag":"c:foods/mint"
+    },
+    {
+      "item":"cocktailsdelight:rum"
+    },
+    {
+      "item":"minecraft:glass_bottle"
+    },
+    {
+      "item":"minecraft:glass_bottle"
+    }
+  ],
+  "result":{
+    "id":"cocktailsdelight:mojito",
+    "count":2
+  }
+}

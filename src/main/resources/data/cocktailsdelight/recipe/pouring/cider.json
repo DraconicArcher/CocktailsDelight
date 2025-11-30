@@ -1,0 +1,12 @@
+{
+  "type": "brewinandchewin:keg_pouring",
+  "fluid": {
+    "amount": 250,
+    "id": "cocktailsdelight:cider"
+  },
+  "output": {
+    "count": 1,
+    "id": "farmersdelight:apple_cider"
+  },
+  "unit": "millibuckets"
+}

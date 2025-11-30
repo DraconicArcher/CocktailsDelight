@@ -1,0 +1,15 @@
+{
+  "replace": false,
+  "values": [
+    {"id": "rusticdelight:coffee",
+      "required": false},
+    {"id": "rusticdelight:dark_coffee",
+      "required": false},
+    {"id": "croptopia:coffee",
+      "required": false},
+    {
+      "id": "extradelight:coffee",
+      "required": false
+    }
+  ]
+}

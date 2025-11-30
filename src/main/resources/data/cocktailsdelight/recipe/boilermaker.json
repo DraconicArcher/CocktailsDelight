@@ -1,0 +1,22 @@
+{
+            "type":"minecraft:crafting_shapeless",
+  "category": "misc",
+            "ingredients":[
+               {
+                  "item":"brewinandchewin:beer"
+               },
+               {
+                  "item":"cocktailsdelight:whiskey"
+               },
+              {
+                "item":"brewinandchewin:tankard"
+              },
+              {
+                "item":"brewinandchewin:tankard"
+              }
+            ],
+            "result":{
+               "id":"cocktailsdelight:boilermaker",
+               "count":2
+            }
+         }

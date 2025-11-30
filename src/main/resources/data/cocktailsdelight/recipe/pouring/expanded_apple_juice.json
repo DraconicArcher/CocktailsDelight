@@ -1,0 +1,22 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "expandeddelight"
+    }
+  ],
+  "type": "brewinandchewin:keg_pouring",
+  "container": {
+    "count": 1,
+    "id": "minecraft:glass_bottle"
+  },
+  "fluid": {
+    "amount": 250,
+    "id": "cocktailsdelight:cider"
+  },
+  "output": {
+    "count": 1,
+    "id": "expandeddelight:apple_juice"
+  },
+  "unit": "millibuckets"
+}

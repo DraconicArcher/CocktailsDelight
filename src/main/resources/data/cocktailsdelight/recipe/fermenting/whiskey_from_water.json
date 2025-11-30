@@ -1,0 +1,35 @@
+{
+
+
+  "type": "brewinandchewin:fermenting",
+  "base_fluid": {
+    "amount": 1000,
+    "ingredient": {
+      "id": "minecraft:water"
+    },
+    "unit": "millibuckets"
+  },
+  "fermentingtime": 10800,
+  "experience": 2.0,
+  "ingredients": [
+    {
+      "item":"minecraft:wheat"
+    },
+    {
+      "item":"minecraft:wheat"
+    },
+    {
+      "item": "farmersdelight:straw"
+    },
+    {
+      "item": "minecraft:brown_mushroom"
+    }
+  ],
+  "result": {
+    "amount": 1000,
+    "id": "cocktailsdelight:whiskey"
+  },
+  "temperature": 5,
+  "unit": "millibuckets"
+
+}

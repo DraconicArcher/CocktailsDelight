@@ -1,0 +1,43 @@
+
+{
+   "neoforge:conditions":[
+      {
+         "type":"neoforge:not",
+         "value":{
+            "type":"neoforge:tag_empty",
+            "tag":"c:nuts"
+         }
+      }
+   ],
+   "type": "brewinandchewin:fermenting",
+   "base_fluid": {
+      "amount": 1000,
+      "ingredient": {
+         "id": "minecraft:water"
+      },
+      "unit": "millibuckets"
+   },
+   "fermentingtime": 7200,
+   "experience": 1.0,
+   "ingredients": [
+      {
+         "item":"minecraft:wheat"
+      },
+      {
+         "item":"minecraft:wheat"
+      },
+      {
+         "item":"minecraft:wheat"
+      },
+      {
+         "tag": "c:nuts"
+      }
+   ],
+   "result": {
+      "amount": 1000,
+      "id": "cocktailsdelight:nut_brown_ale"
+   },
+   "temperature": 3,
+   "unit": "millibuckets"
+
+}
