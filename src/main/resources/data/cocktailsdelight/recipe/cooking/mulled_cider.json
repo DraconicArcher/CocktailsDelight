@@ -1,0 +1,18 @@
+{
+
+  "type": "farmersdelight:cooking",
+  "experience": 1.0,
+  "ingredients": [
+    {
+      "tag": "c:foods/mulling_spice"
+    },
+    {
+      "item": "hard_cider"
+    }
+  ],
+  "recipe_book_tab": "misc",
+  "result": {
+    "count": 1,
+    "id": "cocktailsdelight:mulled_cider"
+  }
+}

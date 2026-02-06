@@ -48,6 +48,10 @@ public class ThirstWasTaken {
         event.addDrink(CDItems.CRANBERRY_JUICE.get(), 10, 16);
         event.addDrink(CDItems.JOHNNY_SILVERHAND.get(), 12, 22);
         event.addDrink(CDItems.MEDINA.get(), 12, 22);
+        event.addDrink(CDItems.HOT_TODDY.get(), 10, 16);
+        event.addDrink(CDItems.MULLED_CIDER.get(), 10, 16);
+        event.addDrink(CDItems.MINT_JULEP.get(), 12, 22);
+        event.addDrink(CDItems.BLACK_CUBAN.get(), 12, 18);
     }
 
 

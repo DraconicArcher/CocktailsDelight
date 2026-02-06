@@ -239,6 +239,28 @@ public class CDFoods {
             .effect(() -> new MobEffectInstance(MobEffects.FIRE_RESISTANCE, 600, 0), 1.0F)
             .effect(() -> new MobEffectInstance(MobEffects.DAMAGE_BOOST, 600, 0), 1.0F).nutrition(2).saturationModifier(1).alwaysEdible().build();
 
+    public static final FoodProperties HOT_TODDY = new FoodProperties.Builder()
+            .effect(() -> new MobEffectInstance(BnCEffects.TIPSY, 200, 0), 1.0F)
+            .effect(() -> new MobEffectInstance(BnCEffects.INTOXICATION, 100, 0), 1.0F)
+            .effect(() -> new MobEffectInstance(ModEffects.COMFORT, 600, 0), 1.0F).alwaysEdible().build();
+
+    public static final FoodProperties MULLED_CIDER = new FoodProperties.Builder()
+            .effect(() -> new MobEffectInstance(BnCEffects.TIPSY, 1800, 0), 1.0F)
+            .effect(() -> new MobEffectInstance(BnCEffects.INTOXICATION, 1200, 0), 1.0F)
+            .effect(() -> new MobEffectInstance(MobEffects.ABSORPTION, 600, 0), 1.0F).alwaysEdible().build();
+
+    public static final FoodProperties MINT_JULEP = new FoodProperties.Builder()
+            .effect(() -> new MobEffectInstance(BnCEffects.TIPSY, 1800, 0), 1.0F)
+            .effect(() -> new MobEffectInstance(BnCEffects.INTOXICATION, 1200, 0), 1.0F)
+            .effect(() -> new MobEffectInstance(MobEffects.MOVEMENT_SPEED, 600, 0), 1.0F).alwaysEdible().build();
+
+    public static final FoodProperties BLACK_CUBAN = new FoodProperties.Builder()
+            .effect(() -> new MobEffectInstance(BnCEffects.TIPSY, 1800, 0), 1.0F)
+            .effect(() -> new MobEffectInstance(BnCEffects.INTOXICATION, 800, 0), 1.0F)
+            .effect(() -> new MobEffectInstance(MobEffects.DAMAGE_RESISTANCE, 600, 0), 1.0F).alwaysEdible().build();
+
+
+
     public static final FoodProperties CRANBERRY_JUICE = new FoodProperties.Builder()
             .effect(() -> new MobEffectInstance(MobEffects.DAMAGE_RESISTANCE, 600, 2), 1.0F).nutrition(2).saturationModifier(1).alwaysEdible().build();
 

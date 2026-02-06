@@ -125,6 +125,10 @@ public class Cocktailsdelight {
             event.accept(CDItems.JOHNNY_SILVERHAND);
             event.accept(CDItems.MEDINA);
             event.accept(CDItems.CRANBERRY_JUICE);
+            event.accept(CDItems.HOT_TODDY);
+            event.accept(CDItems.MULLED_CIDER);
+            event.accept(CDItems.MINT_JULEP);
+            event.accept(CDItems.BLACK_CUBAN);
         }
 
         if(event.getTabKey() == CreativeModeTabs.BUILDING_BLOCKS) {

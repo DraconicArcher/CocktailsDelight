@@ -1,0 +1,44 @@
+
+{
+   "neoforge:conditions":[
+      {
+         "type":"neoforge:not",
+         "value":{
+            "type":"neoforge:tag_empty",
+            "tag":"c:foods/lemon"
+         }
+      },
+      {
+         "type":"neoforge:not",
+         "value":{
+            "type":"neoforge:tag_empty",
+            "tag":"c:foods/mulling_spice"
+         }
+      }
+   ],
+   "type":"minecraft:crafting_shapeless",
+   "ingredients":[
+      {
+         "tag":"c:foods/lemon"
+      },
+      {
+         "item":"cocktailsdelight:whiskey"
+      },
+      {
+         "item":"minecraft:honey"
+      },
+      {
+         "tag":"c:foods/mulling_spice"
+      },
+      {
+         "item":"minecraft:glass_bottle"
+      },
+      {
+         "item":"minecraft:glass_bottle"
+      }
+   ],
+   "result":{
+      "id":"cocktailsdelight:hot_toddy",
+      "count":2
+   }
+}

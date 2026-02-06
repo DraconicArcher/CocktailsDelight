@@ -29,33 +29,56 @@ import java.util.List;
 
 public class CDConfiguredFeatures {
 
-    public static final ResourceKey<ConfiguredFeature<?, ?>> WILD_RED_GRAPES_KEY = registerKey("wild_red_grapes");
-    public static final ResourceKey<ConfiguredFeature<?, ?>> WILD_WHITE_GRAPES_KEY = registerKey("wild_white_grapes");
+    public static final ResourceKey<ConfiguredFeature<?, ?>> WILD_RED_GRAPES_KEY =
+            registerKey("wild_red_grapes");
+
+    public static final ResourceKey<ConfiguredFeature<?, ?>> WILD_WHITE_GRAPES_KEY =
+            registerKey("wild_white_grape"); // ✅ plural fixed
 
 
     public static void bootstrap(BootstrapContext<ConfiguredFeature<?, ?>> context) {
 
         register(context, WILD_RED_GRAPES_KEY, Feature.RANDOM_PATCH,
-                FeatureUtils.simplePatchConfiguration(Feature.SIMPLE_BLOCK,
-                        new SimpleBlockConfiguration(BlockStateProvider.simple(CDBlocks.WILD_RED_GRAPES.get()
-                                .defaultBlockState().setValue(SweetBerryBushBlock.AGE, 3))
-                        ), List.of(Blocks.GRASS_BLOCK)));
+                FeatureUtils.simplePatchConfiguration(
+                        Feature.SIMPLE_BLOCK,
+                        new SimpleBlockConfiguration(
+                                BlockStateProvider.simple(
+                                        CDBlocks.WILD_RED_GRAPES.get()
+                                                .defaultBlockState()
+                                                .setValue(SweetBerryBushBlock.AGE, 3)
+                                )
+                        ),
+                        List.of(Blocks.GRASS_BLOCK)
+                )
+        );
 
         register(context, WILD_WHITE_GRAPES_KEY, Feature.RANDOM_PATCH,
-                FeatureUtils.simplePatchConfiguration(Feature.SIMPLE_BLOCK,
-                        new SimpleBlockConfiguration(BlockStateProvider.simple(CDBlocks.WILD_WHITE_GRAPES.get()
-                                .defaultBlockState().setValue(SweetBerryBushBlock.AGE, 3))
-                        ), List.of(Blocks.GRASS_BLOCK)));
-
-
+                FeatureUtils.simplePatchConfiguration(
+                        Feature.SIMPLE_BLOCK,
+                        new SimpleBlockConfiguration(
+                                BlockStateProvider.simple(
+                                        CDBlocks.WILD_WHITE_GRAPES.get()
+                                                .defaultBlockState()
+                                                .setValue(SweetBerryBushBlock.AGE, 3)
+                                )
+                        ),
+                        List.of(Blocks.GRASS_BLOCK)
+                )
+        );
     }
 
-    public static ResourceKey<ConfiguredFeature<?, ?>> registerKey(String name) {
-        return ResourceKey.create(Registries.CONFIGURED_FEATURE, ResourceLocation.fromNamespaceAndPath(Cocktailsdelight.MOD_ID, name));
+    private static ResourceKey<ConfiguredFeature<?, ?>> registerKey(String name) {
+        return ResourceKey.create(
+                Registries.CONFIGURED_FEATURE,
+                ResourceLocation.fromNamespaceAndPath(Cocktailsdelight.MOD_ID, name)
+        );
     }
 
-    private static <FC extends FeatureConfiguration, F extends Feature<FC>> void register(BootstrapContext<ConfiguredFeature<?, ?>> context,
-                                                                                          ResourceKey<ConfiguredFeature<?, ?>> key, F feature, FC configuration) {
+    private static <FC extends FeatureConfiguration, F extends Feature<FC>>
+    void register(BootstrapContext<ConfiguredFeature<?, ?>> context,
+                  ResourceKey<ConfiguredFeature<?, ?>> key,
+                  F feature,
+                  FC configuration) {
         context.register(key, new ConfiguredFeature<>(feature, configuration));
     }
 }

@@ -245,6 +245,22 @@ public class CDItems {
         return new DrinkableItem((new Item.Properties()).stacksTo(64).food(CDFoods.MEDINA), true,false);
     });
 
+    public static DeferredItem<Item> HOT_TODDY = ITEMS.register("hot_toddy", () -> {
+        return new DrinkableItem((new Item.Properties()).stacksTo(64).food(CDFoods.HOT_TODDY), true,false);
+    });
+
+    public static DeferredItem<Item> MULLED_CIDER = ITEMS.register("mulled_cider", () -> {
+        return new DrinkableItem((new Item.Properties()).stacksTo(64).food(CDFoods.MULLED_CIDER), true,false);
+    });
+
+    public static DeferredItem<Item> MINT_JULEP = ITEMS.register("mint_julep", () -> {
+        return new DrinkableItem((new Item.Properties()).stacksTo(64).food(CDFoods.MINT_JULEP), true,false);
+    });
+
+    public static DeferredItem<Item> BLACK_CUBAN = ITEMS.register("black_cuban", () -> {
+        return new DrinkableItem((new Item.Properties()).stacksTo(64).craftRemainder(BnCItems.TANKARD).food(CDFoods.BLACK_CUBAN), true,false);
+    });
+
     public static DeferredItem<Item> CRANBERRY_JUICE = ITEMS.register("cranberry_juice", () -> {
         return new DrinkableItem((new Item.Properties()).stacksTo(64).food(CDFoods.CRANBERRY_JUICE), true,false);
     });

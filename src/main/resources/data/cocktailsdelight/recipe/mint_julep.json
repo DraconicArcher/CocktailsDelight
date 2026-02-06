@@ -1,0 +1,31 @@
+
+{
+   "neoforge:conditions":[
+      {
+         "type":"neoforge:not",
+         "value":{
+            "type":"neoforge:tag_empty",
+            "tag":"c:foods/mint"
+         }
+      }
+   ],
+   "type":"minecraft:crafting_shapeless",
+   "ingredients":[
+      {
+         "tag":"c:foods/mint"
+      },
+      {
+         "item":"cocktailsdelight:whiskey"
+      },
+      {
+         "item":"minecraft:sugar"
+      },
+      {
+         "item":"minecraft:glass_bottle"
+      }
+   ],
+   "result":{
+      "id":"cocktailsdelight:mint_julep",
+      "count":1
+   }
+}

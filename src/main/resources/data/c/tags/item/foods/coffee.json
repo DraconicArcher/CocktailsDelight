@@ -10,6 +10,10 @@
     {
       "id": "extradelight:coffee",
       "required": false
+    },
+    {
+      "id": "froottrees:coffee",
+      "required": false
     }
   ]
 }

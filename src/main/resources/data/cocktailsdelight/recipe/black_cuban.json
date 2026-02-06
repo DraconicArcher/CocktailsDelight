@@ -1,0 +1,39 @@
+
+
+{
+  "neoforge:conditions":[
+    {
+      "type":"neoforge:not",
+      "value":{
+        "type":"neoforge:tag_empty",
+        "tag":"c:foods/coffee"
+      }
+    }
+  ],
+  "type":"minecraft:crafting_shapeless",
+  "ingredients":[
+
+    {
+      "tag":"c:foods/coffee"
+    },
+    {
+      "item":"cocktailsdelight:rum"
+    },
+    {
+      "tag":"c:drinks_milk"
+    },
+    {
+      "item":"minecraft:glass_bottle"
+    },
+    {
+      "item":"minecraft:glass_bottle"
+    },
+    {
+      "item":"minecraft:glass_bottle"
+    }
+  ],
+  "result":{
+    "id":"cocktailsdelight:black_cuban",
+    "count":3
+  }
+}
